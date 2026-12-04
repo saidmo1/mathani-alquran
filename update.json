@@ -5,5 +5,8 @@
   "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.4/mathani-noor-1.1.4-26-release.apk",
   "sha256": "d000e9201f40e0ac9247c7633867305c7a24da18d16199cb7ab58bf8f4b7fdf7",
   "sizeBytes": 23496964,
-  "notes": "تحديث جديد: التطبيق بقى بيعرض لك نسخة جديدة وينزّلها من جواه."
+  "notes": {
+    "ar": "تحديث جديد: التطبيق بقى بيعرض لك نسخة جديدة وينزّلها من جواه.",
+    "en": "New: the app now shows when a new version is available and downloads it in-app."
+  }
 }
