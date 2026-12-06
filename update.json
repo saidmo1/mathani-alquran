@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 27,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.4/mathani-noor-1.1.4-27-release.apk",
-  "sha256": "537dd3aaca6fd9aadda508ba0e0ebe62de6ecd2964fb7c8e85c2d599d7bd1b03",
-  "sizeBytes": 23496960,
+  "versionCode": 29,
+  "versionName": "1.1.6",
+  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.6/mathani-noor-1.1.6-29-release.apk",
+  "sha256": "c9314adb272541805e291de7f8baa7dcd3a7b311bada9cdecbf1dbd4ce43f79a",
+  "sizeBytes": 23921120,
   "notes": {
-    "ar": "تحديث جديد: زر «مشاركة التطبيق» في الشاشة الرئيسية وآخر القائمة الجانبية، والتطبيق بيقدر يعرض لك النسخة الجديدة وينزّلها من جواه.",
-    "en": "New: a share button on the home screen and at the end of the side menu, and the app can show a new version and install it in-app."
+    "ar": "جديد: تذكير صوتي بالأذكار — سبعة أذكار بصوت مسموع تتناوب على الفاصل اللي تختاره (٥ إلى ١٢٠ دقيقة)، وتشتغل والشاشة مقفولة والتطبيق مقفول.\n• صفحة «عن التطبيق» اتحدثت: لينكات الموقع وسياسة الخصوصية والتحميل، وبيانات المطوّر والإيميل.\n• إسناد التسجيلات الصوتية لمشروع OpenDua (رخصة CC BY 4.0) في «المصادر والتراخيص».",
+    "en": "New: spoken adhkar reminders — seven adhkar rotate at the interval you choose (5 to 120 minutes) and play while the screen is locked or the app is closed.\n• Updated About page: website, privacy policy and download links, plus developer details and contact email.\n• Audio credits for OpenDua (CC BY 4.0) added under Sources & Licenses."
   }
 }
