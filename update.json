@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 29,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.6/mathani-noor-1.1.6-29-release.apk",
-  "sha256": "c9314adb272541805e291de7f8baa7dcd3a7b311bada9cdecbf1dbd4ce43f79a",
-  "sizeBytes": 23921120,
+  "versionCode": 33,
+  "versionName": "1.1.10",
+  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.10/mathani-alquran-1.1.10.apk",
+  "sha256": "8031d9bd117ea2ef95de5db00439e0041af8a29c13ae3ec89d42b874fffe5360",
+  "sizeBytes": 23937540,
   "notes": {
-    "ar": "جديد: تذكير صوتي بالأذكار — سبعة أذكار بصوت مسموع تتناوب على الفاصل اللي تختاره (٥ إلى ١٢٠ دقيقة)، وتشتغل والشاشة مقفولة والتطبيق مقفول.\n• صفحة «عن التطبيق» اتحدثت: لينكات الموقع وسياسة الخصوصية والتحميل، وبيانات المطوّر والإيميل.\n• إسناد التسجيلات الصوتية لمشروع OpenDua (رخصة CC BY 4.0) في «المصادر والتراخيص».",
-    "en": "New: spoken adhkar reminders — seven adhkar rotate at the interval you choose (5 to 120 minutes) and play while the screen is locked or the app is closed.\n• Updated About page: website, privacy policy and download links, plus developer details and contact email.\n• Audio credits for OpenDua (CC BY 4.0) added under Sources & Licenses."
+    "ar": "إيه اللي اتصلح:\n• التذكير الصوتي بالأذكار بقى يشتغل بعد تحديث التطبيق، وبعد إعادة تشغيل الموبايل، وبعد فتح التطبيق. قبل كده كان بيسكت بعد أي تحديث.\n• بقى يوصل في وقته والتطبيق مقفول أو الشاشة مقفولة، بدل ما يوصل متأخر أو يتلغي.\n• بقى يشتغل حتى لو فيه تطبيق تاني شغال في الخلفية أو ماسك الصوت، بدل ما يسكت خالص.\n• تنبيه ما قبل الصلاة: مفيش رنين متكرر، وفيه زرار إيقاف، والصوت بيقف لما الشاشة تتطفي.\nإيه اللي اتضاف:\n• بلوك في الإعدادات يقول آخر حالة للتذكير الصوتي ووقتها، ولو فيه إذن ناقص بيقول أنهي إذن بالظبط.\n• أزرار سريعة لفتح إذن «المنبهات والتذكيرات» وإعدادات التنبيهات، وتنبيه لو الموبايل بيوقف التطبيق في الخلفية.\n• حفظ تلقائي لإعدادات الأذكار بدون زرار حفظ.",
+    "en": "Fixed:\n• The audible adhkar reminder now keeps working after an app update, after a phone restart, and after opening the app. Before, it went silent after every update.\n• It now arrives on time with the app closed or the screen off, instead of arriving late or being dropped.\n• It now plays even when another app is running in the background or holding the audio, instead of staying silent.\n• Pre-prayer alert: no repeating chime, a stop button, and the sound stops when the screen turns off.\nAdded:\n• A status block in settings showing the last audible reminder attempt, its time, and exactly which permission is missing.\n• Quick buttons to open the \"alarms & reminders\" permission and notification settings, plus a notice when the phone is blocking the app in the background.\n• Automatic saving for the adhkar settings, with no save button."
   }
 }
