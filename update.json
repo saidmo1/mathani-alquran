@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 33,
-  "versionName": "1.1.10",
-  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.10/mathani-alquran-1.1.10.apk",
-  "sha256": "8031d9bd117ea2ef95de5db00439e0041af8a29c13ae3ec89d42b874fffe5360",
+  "versionCode": 34,
+  "versionName": "1.1.11",
+  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.11/mathani-alquran-1.1.11.apk",
+  "sha256": "1bda82f9e52507394a8f504b74af84cb5faf6d96fb2f1b9d1f634698cc1aa0ab",
   "sizeBytes": 23937540,
   "notes": {
-    "ar": "إيه اللي اتصلح:\n• التذكير الصوتي بالأذكار بقى يشتغل بعد تحديث التطبيق، وبعد إعادة تشغيل الموبايل، وبعد فتح التطبيق. قبل كده كان بيسكت بعد أي تحديث.\n• بقى يوصل في وقته والتطبيق مقفول أو الشاشة مقفولة، بدل ما يوصل متأخر أو يتلغي.\n• بقى يشتغل حتى لو فيه تطبيق تاني شغال في الخلفية أو ماسك الصوت، بدل ما يسكت خالص.\n• تنبيه ما قبل الصلاة: مفيش رنين متكرر، وفيه زرار إيقاف، والصوت بيقف لما الشاشة تتطفي.\nإيه اللي اتضاف:\n• بلوك في الإعدادات يقول آخر حالة للتذكير الصوتي ووقتها، ولو فيه إذن ناقص بيقول أنهي إذن بالظبط.\n• أزرار سريعة لفتح إذن «المنبهات والتذكيرات» وإعدادات التنبيهات، وتنبيه لو الموبايل بيوقف التطبيق في الخلفية.\n• حفظ تلقائي لإعدادات الأذكار بدون زرار حفظ.",
-    "en": "Fixed:\n• The audible adhkar reminder now keeps working after an app update, after a phone restart, and after opening the app. Before, it went silent after every update.\n• It now arrives on time with the app closed or the screen off, instead of arriving late or being dropped.\n• It now plays even when another app is running in the background or holding the audio, instead of staying silent.\n• Pre-prayer alert: no repeating chime, a stop button, and the sound stops when the screen turns off.\nAdded:\n• A status block in settings showing the last audible reminder attempt, its time, and exactly which permission is missing.\n• Quick buttons to open the \"alarms & reminders\" permission and notification settings, plus a notice when the phone is blocking the app in the background.\n• Automatic saving for the adhkar settings, with no save button."
+    "ar": "جديد: فترة ليلية هادئة. من 12:00 ص لحد 6:00 ص بيتوقف التذكير الصوتي بالأذكار ونافذة الأذكار، ولو التسجيل شغال وقت بداية الفترة بيقف. الأذان وتنبيهات الصلوات زي ما هي. تقدر تغيّر مواعيد الفترة أو تقفلها من إعدادات تذكيرات الأذكار.",
+    "en": "New: a quiet night window. From 12:00 AM to 6:00 AM the audible dhikr reminder and the adhkar popup stay silent, and a recording already playing stops when the window begins. The adhan and the prayer alerts are unchanged. You can change the hours or turn the window off in the adhkar reminder settings."
   }
 }
