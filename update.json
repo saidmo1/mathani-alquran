@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 34,
-  "versionName": "1.1.11",
-  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.11/mathani-alquran-1.1.11.apk",
-  "sha256": "1bda82f9e52507394a8f504b74af84cb5faf6d96fb2f1b9d1f634698cc1aa0ab",
+  "versionCode": 35,
+  "versionName": "1.1.12",
+  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.12/mathani-alquran-1.1.12.apk",
+  "sha256": "a0032e9b7b1a89373177ce469a3d2b30223b2b85fa91a38fd2d65deff812fbb0",
   "sizeBytes": 23937540,
   "notes": {
-    "ar": "جديد: فترة ليلية هادئة. من 12:00 ص لحد 6:00 ص بيتوقف التذكير الصوتي بالأذكار ونافذة الأذكار، ولو التسجيل شغال وقت بداية الفترة بيقف. الأذان وتنبيهات الصلوات زي ما هي. تقدر تغيّر مواعيد الفترة أو تقفلها من إعدادات تذكيرات الأذكار.",
-    "en": "New: a quiet night window. From 12:00 AM to 6:00 AM the audible dhikr reminder and the adhkar popup stay silent, and a recording already playing stops when the window begins. The adhan and the prayer alerts are unchanged. You can change the hours or turn the window off in the adhkar reminder settings."
+    "ar": "إصلاح عرض التاريخ الهجري في ويدجت مواقيت الصلاة.",
+    "en": "Fixed the Hijri date display in the prayer times widget."
   }
 }
