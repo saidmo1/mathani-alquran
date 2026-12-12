@@ -1,12 +1,12 @@
 {
-  "schema": 1,
-  "versionCode": 35,
-  "versionName": "1.1.12",
-  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.12/mathani-alquran-1.1.12.apk",
-  "sha256": "a0032e9b7b1a89373177ce469a3d2b30223b2b85fa91a38fd2d65deff812fbb0",
-  "sizeBytes": 23937540,
-  "notes": {
-    "ar": "إصلاح عرض التاريخ الهجري في ويدجت مواقيت الصلاة.",
-    "en": "Fixed the Hijri date display in the prayer times widget."
-  }
+ "schema": 1,
+ "versionCode": 37,
+ "versionName": "1.1.14",
+ "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.14/mathani-alquran-1.1.14.apk",
+ "sha256": "cca6c1d0dc55025660643543fa8a4c43b3c229c4fdb33832ba19e87642dcb81c",
+ "sizeBytes": 24234065,
+ "notes": {
+  "ar": "قايمة قراء أوسع (١٨ قارئًا) مع شيت اختيار جديد فيه بحث وكروت بالاسم والوصف وجودة الصوت، وإضافة تقارير الأعطال (Crashlytics) مع مفاتيح سياق، وأحداث استخدام مجهولة (فتح المصحف، إكمال الورد، تشغيل ذكر، تغيير القارئ).",
+  "en": "A wider reciter list (18 reciters) with a new picker sheet: search, cards with name, style and audio quality. Plus crash reporting (Crashlytics) with context keys, and anonymous usage events (mushaf opened, wird completed, dhikr played, reciter changed)."
+ }
 }
