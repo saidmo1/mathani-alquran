@@ -10,9 +10,9 @@ Nothing here touches `main`, the release, or the updater feed.
 ## Quick start
 
 ```bash
-./recover.sh                                  # download v1.1.14 APK, run all four stages
-./recover.sh app.apk build build,sign         # rebuild after editing smali/resources
-./recover.sh app.apk build decode             # decode only
+bash recover.sh                                  # download v1.1.14 APK, run all four stages
+bash recover.sh app.apk build build,sign         # rebuild after editing smali/resources
+bash recover.sh app.apk build decode             # decode only
 ```
 
 Stages: `decode` (apktool d), `build` (apktool b), `sign` (uber-apk-signer), `jadx`
