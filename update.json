@@ -6,7 +6,7 @@
   "sha256": "56cebc721e0cde950776b5af41189101e6d37ef15d12f4450760c305afe08183",
   "sizeBytes": 25041398,
   "notes": {
-    "ar": "١.١.١٥: الأذكار الصوتية بقت توقف لوحدها أول ما يشتغل صوت تاني (مكالمة، فويس، يوتيوب، موسيقى)، وبترجع تكمل لوحدها لما الصوت التاني يخلص. مهم: النسخة دي موقّعة بمفتاح جديد، فلازم تمسح النسخة القديمة من إعدادات التليفون الأول (التطبيقات ← مَثاني ← إلغاء التثبيت)، وبعدها ثبّت النسخة الجديدة من لينك التحميل. التحديث التلقائي جوه التطبيق هيفشل من غير المسح.",
-    "en": "1.1.15: audible adhkar now pause as soon as another sound starts (call, voice note, YouTube, music) and resume on their own when it ends. Important: this build is signed with a new key, so uninstall the old app first (Settings > Apps > Mathani > Uninstall), then install the new build from the download link. In-app auto-update will fail without that uninstall."
+    "ar": "١.١.١٥: الأذكار الصوتية بقت توقف لوحدها أول ما يشتغل صوت تاني، وبترجع تكمل لما يخلص.\n\nمهم: النسخة دي موقّعة بمفتاح جديد، فالتحديث جوه التطبيق مش هينفع فوق القديم. الترتيب الصح:\n١. افتح اللينك ده في المتصفح ونزّل الـAPK الأول:\nhttps://github.com/saidmo1/mathani-alquran/releases/tag/v1.1.15\n٢. بعد ما التنزيل يخلص، امسح التطبيق القديم من الإعدادات.\n٣. افتح الملف من «الملفات ← التنزيلات» وثبّته.\n\nلو مسحت التطبيق قبل ما تنزّل، الملف بيضيع — نزّله تاني من نفس اللينك.",
+    "en": "1.1.15: audible adhkar now pause as soon as another sound starts, and resume when it ends.\n\nImportant: this build is signed with a new key, so the in-app update cannot install over the old app. Correct order:\n1. Open this link in a browser and download the APK first:\nhttps://github.com/saidmo1/mathani-alquran/releases/tag/v1.1.15\n2. Once the download finishes, uninstall the old app from Settings.\n3. Open the file from Files > Downloads and install it.\n\nIf you uninstall before downloading, the file is lost - download it again from the same link."
   }
 }
