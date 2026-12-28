@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "versionCode": 40,
-  "versionName": "1.1.17",
-  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.17/mathani-alquran-1.1.17.apk",
-  "sha256": "4cb26990928646a7d9f83b391f5dbd79559b9d379d094b02c5f560114f02baf9",
+  "versionCode": 41,
+  "versionName": "1.1.18",
+  "apkUrl": "https://github.com/saidmo1/mathani-alquran/releases/download/v1.1.18/mathani-alquran-1.1.18.apk",
+  "sha256": "47d8a086d156d52dfe73c9c28b60460c8b81637bf91e6958bf0ca594c9371e29",
   "sizeBytes": 25037418,
   "notes": {
-    "ar": "١.١.١٧: إصلاح القفل الإجباري اللي كان بيحصل لما تفتح «مواقيت الصلاة» أو «بطاقات الأذكار» من القائمة الجانبية في النسخة اللي فاتت. وكمان إشعار حقيقي جوه التطبيق أول ما تنزل نسخة جديدة، بيقولك فيه تحديث ويفتحلك صفحة التحديث.\n\nالنسخة موقّعة بنفس مفتاح ١.١.١٥ و١.١.١٦، فالتحديث جوه التطبيق شغال عادي.",
-    "en": "1.1.17: fixes the force close that happened when opening Prayer Times or Adhkar Cards from the side menu in the previous build, and adds a real in-app notification when a new version is available that opens the update page.\n\nSigned with the same key as 1.1.15 and 1.1.16, so the in-app update works normally."
+    "ar": "١.١.١٨: إصلاح القفل الإجباري اللي كان بيحصل لما تفتح «مواقيت الصلاة» أو «بطاقات الأذكار» من القائمة الجانبية، وإصلاح زرار «تثبيت» جوه التطبيق اللي كان مش بيعمل حاجة على أندرويد الحديث.\n\nمهم: نزّل التحديث ده من صفحة الإصدارات في المتصفح مرة واحدة، وبعد كده التحديث من جوه التطبيق هيشتغل عادي.",
+    "en": "1.1.18: fixes the force close when opening Prayer Times or Adhkar Cards from the side menu, and fixes the in-app Install button that did nothing on modern Android.\n\nImportant: install this update once from the releases page in your browser; after that the in-app updater works normally."
   }
 }
